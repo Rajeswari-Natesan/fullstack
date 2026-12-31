@@ -1,0 +1,39 @@
+<!DOCTYPE html>>
+<html>
+    <head>
+        <title>
+            Student Details Form
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Student Details Form</h1>
+        <form>
+            <label>Name: </label>
+            <input type="text" placeholder="Enter student name" id="name"><br>
+            <label>Mark1: </label>
+            <input type="number" placeholder="Enter your tamil mark" id="mark1"><br>
+            <label>Mark2: </label>
+            <input type="number" placeholder="Enter your english mark" id="mark2"><br>
+            <label>Mark3: </label>
+            <input type="number" placeholder="Enter your maths mark" id="mark3"><br>
+            <label>Mark4: </label>
+            <input type="number" placeholder="Enter your science mark" id="mark4"><br>
+            <label>Mark5: </label>
+            <input type="number" placeholder="Enter your social mark" id="mark5"><br>
+            <button type="submit" onclick="getValues(event)">Calculate</button>
+            <button type="button" onclick="clearValues(event)">Clear</button>
+        </form>
+        <h2>Student Exam Result</h2>
+        <p>Student Name:<span id="displayName"></span></p>
+        <p>Mark1:<span id="displayMark1"></span></p>
+        <p>Mark2:<span id="displayMark2"></span></p>
+        <p>Mark3:<span id="displayMark3"></span></p>
+        <p>Mark4:<span id="displayMark4"></span></p>
+        <p>Mark5:<span id="displayMark5"></span></p>
+        <p>Total:<span id="displayTotal"></span></p>
+        <p>Final Value:<span id="displayFinalResult"></span></p>
+        <p>Pass/Fail:<span id="displayPassFail"></span></p>
+        <script src="script.js"></script>
+    </body>
+</html>
